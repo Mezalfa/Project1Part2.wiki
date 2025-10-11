@@ -1,12 +1,11 @@
 
 ****Dockerfile****
-<img width="1440" height="900" alt="Screenshot 2025-10-08 at 4 09 38 AM" src="https://github.com/user-attachments/assets/2d70d9e9-8f26-47cc-91e6-643cd15f770a" />
 
-****Docker build command/output****
-<img width="1440" height="900" alt="Screenshot 2025-10-08 at 4 10 18 AM" src="https://github.com/user-attachments/assets/161e15b8-41d8-4cdd-b30c-5517a55eac80" />
+<img width="1440" height="900" alt="Screenshot 2025-10-10 at 9 25 31 PM" src="https://github.com/user-attachments/assets/8ee412b3-9851-4f71-9237-b10d560129ba" />
 
-****Docker run command/output****
-<img width="1440" height="900" alt="Screenshot 2025-10-08 at 4 27 53 AM" src="https://github.com/user-attachments/assets/1b1544ce-a20f-47a1-8d90-50c371bd32d3" />
+
+<img width="1440" height="900" alt="Screenshot 2025-10-10 at 9 25 48 PM" src="https://github.com/user-attachments/assets/8d72a83e-c382-4805-894b-fd02fe89920a" />
 
 ****Website****
-<img width="1440" height="900" alt="Screenshot 2025-10-08 at 4 27 34 AM" src="https://github.com/user-attachments/assets/3c76cd36-d03e-4493-8de0-5b537c93adcf" />
+
+<img width="1440" height="900" alt="Screenshot 2025-10-10 at 8 08 19 PM" src="https://github.com/user-attachments/assets/02a1fd1e-11f0-4add-a23b-441d1a2efb16" />
