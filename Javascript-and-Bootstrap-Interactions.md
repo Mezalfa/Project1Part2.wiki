@@ -4,6 +4,10 @@
 
 <img width="1440" height="900" alt="Screenshot 2025-10-10 at 8 08 19 PM" src="https://github.com/user-attachments/assets/ea232956-7d25-4dbc-92ad-ffdb734997da" />
 
+
+
+
+
 ****When user click try it button, website scrolls down to the upload section****
 
 <img width="1440" height="900" alt="Screenshot 2025-10-10 at 8 08 19 PM" src="https://github.com/user-attachments/assets/87dfb663-0ac9-4d71-8579-d8b2f77bd0b5" />
