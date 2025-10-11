@@ -7,3 +7,6 @@ URL:
 
 
 
+<img width="1440" height="900" alt="Screenshot 2025-10-10 at 8 12 23 PM" src="https://github.com/user-attachments/assets/cee5a4b5-cff3-4518-8206-1e3d36342e14" />
+<img width="1440" height="900" alt="Screenshot 2025-10-10 at 8 13 03 PM" src="https://github.com/user-attachments/assets/4ac44c43-373b-4df1-a36f-a4e9a3d6d330" />
+<img width="1440" height="900" alt="Screenshot 2025-10-10 at 8 13 11 PM" src="https://github.com/user-attachments/assets/cac43a4d-b35a-40f3-b0b4-a7b89fd8f555" />
